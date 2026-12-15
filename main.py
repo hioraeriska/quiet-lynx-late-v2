@@ -1,7 +1,7 @@
-"""One-line late excuse entry.
+"""Why the morning slipped, told in one breath.
 
-Writes the single line to entry.txt inside the output directory
-the harness provides, falling back to /output.
+Running this drops that lone sentence into entry.txt inside
+whatever destination the caller names, defaulting to /output.
 """
 
 import os
